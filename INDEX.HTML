@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navya's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <!-- Navbar Section -->
+    <nav>
+        <a href="#" onclick="showSection('sectionHome')">Home</a>
+        <a href="#" onclick="showSection('sectionAbout')">About Me</a>
+        <a href="#" onclick="showSection('sectionEducation')">Education</a>
+        <a href="#" onclick="showSection('sectionSkills')">Skills</a>
+        <a href="#" onclick="showSection('sectionProjects')">Projects</a>
+        <a href="#" onclick="showSection('sectionContact')">Contact Me</a>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="sectionHome" class="section">
+        <div class="container">
+            <h1 id="typing-text"></h1>
+        </div>
+    </div>
+
+    <!-- About Me Section -->
+    <div id="sectionAbout" class="section hidden">
+        <h2>About Me</h2>
+        <p class="lead">
+            Hello! I’m Navya, a passionate and dedicated Computer Science student
+            currently pursuing my B.Tech at Sir C.R. Reddy College of Engineering.
+            I enjoy learning new technologies and applying my skills to build
+            real-world projects that solve problems creatively.
+        </p>
+        <p class="lead">
+            I have strong foundations in <b>HTML, CSS, Bootstrap, SQL, and Python</b>,
+            and I am continuously working on improving my knowledge in <b>JavaScript,
+                Data Analysis, and Frontend Development</b>. I have also gained internship
+            experience in <b>Machine Learning and Data Analysis</b>, where I learned
+            how to extract insights from data using Python and Pandas.
+        </p>
+        <p class="lead">
+            I am detail-oriented, curious, and love challenges. My goal is to
+            become a versatile developer who can design attractive user interfaces
+            and also work with data-driven applications. Alongside academics, I’m preparing
+            for competitive exams like SSC CGL, which is helping me improve my analytical
+            and problem-solving skills.
+        </p>
+        <p class="lead">
+            I believe in continuous learning and teamwork. I enjoy collaborating with
+            peers during internships and college projects, which has strengthened my
+            communication and leadership skills. Outside of academics, I like exploring
+            new technologies, reading about system architectures, and experimenting with
+            creative designs for websites.
+        </p>
+    </div>
+
+    <!-- Education Section -->
+    <div id="sectionEducation" class="section hidden">
+        <h2>Education</h2>
+        <p>
+            Currently pursuing <b>B.Tech in Computer Science and Engineering</b> at
+            <b>Sir C.R. Reddy College of Engineering</b> with a CGPA of <b>8.0</b> (up to now).
+            <br><br>
+            Completed <b>Diploma in Computer Science and Engineering</b> at
+            <b>Sir C.R. Reddy Polytechnic College</b> with <b>85.42%</b>.
+        </p>
+    </div>
+
+    <!-- Skills Section -->
+    <div id="sectionSkills" class="section hidden">
+        <h2>My Skills</h2>
+        <div class="skill"><p>HTML</p> <div class="progress-bar"><div class="progress html">75%</div></div></div>
+        <div class="skill"><p>CSS</p> <div class="progress-bar"><div class="progress css">75%</div></div></div>
+        <div class="skill"><p>Bootstrap</p> <div class="progress-bar"><div class="progress bootstrap">70%</div></div></div>
+        <div class="skill"><p>SQL</p> <div class="progress-bar"><div class="progress sql">65%</div></div></div>
+        <div class="skill"><p>Python</p> <div class="progress-bar"><div class="progress python">60%</div></div></div>
+        <div class="skill"><p>Java</p> <div class="progress-bar"><div class="progress java">55%</div></div></div>
+        <div class="skill"><p>Pandas</p> <div class="progress-bar"><div class="progress pandas">50%</div></div></div>
+    </div>
+
+    <!-- Projects Section -->
+    <div id="sectionProjects" class="section hidden">
+        <h2>My Projects</h2>
+        <div class="project-container">
+            <div class="project">Project 1: Dynamic Website</div>
+            <div class="project">Project 2: Data Analysis Dashboard</div>
+            <div class="project">Project 3: Portfolio Website</div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="sectionContact" class="section hidden">
+        <h2>Contact Me</h2>
+        <div class="social-icons">
+            <a href="https://linkedin.com" target="_blank" class="icon-link"><i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com" target="_blank" class="icon-link"><i class="bi bi-github"></i></a>
+            <a href="https://instagram.com" target="_blank" class="icon-link"><i class="bi bi-instagram"></i></a>
+            <a href="https://twitter.com" target="_blank" class="icon-link"><i class="bi bi-twitter-x"></i></a>
+        </div>
+    </div>
+
+    <!-- JavaScript for Section Navigation & Typing Effect -->
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.add('hidden')); // Hide all sections
+            document.getElementById(sectionId).classList.remove('hidden'); // Show selected section
+            
+            // Reset typing effect when returning to Home
+            if (sectionId === 'sectionHome') {
+                document.getElementById("typing-text").innerHTML = "";
+                index = 0;
+                typeEffect();
+            }
+        }
+
+        // Typing Animation for Welcome Text
+        const text = "Welcome to Navya's Portfolio";
+        let index = 0;
+
+        function typeEffect() {
+            if (index < text.length) {
+                document.getElementById("typing-text").innerHTML += text.charAt(index);
+                index++;
+                setTimeout(typeEffect, 100); // Typing speed control
+            }
+        }
+
+        window.onload = typeEffect;
+    </script>
+
+</body>
+</html>

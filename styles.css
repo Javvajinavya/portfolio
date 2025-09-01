@@ -1,0 +1,148 @@
+/* General Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #1e272e, #485460);
+    color: #f1f2f6;
+}
+
+/* Navbar */
+nav {
+    width: 100%;
+    background: #0c2461;
+    padding: 15px 0;
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #ff9f43;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4757;
+}
+
+/* Section Styling */
+.section {
+    padding: 80px 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Home Page */
+.container {
+    margin: 100px auto 0;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #ff9f43;
+    border-radius: 10px;
+    width: 60%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Typing Animation */
+#typing-text {
+    font-size: 2.5rem;
+    color: #ffd32a;
+    border-right: 3px solid #ffd32a;
+    animation: blink 0.7s steps(2) infinite;
+}
+
+@keyframes blink {
+    50% { border-color: transparent; }
+}
+
+/* About & Education Section */
+#about, #education {
+    background: #2f3542;
+    padding: 50px 20px;
+}
+
+h2 {
+    color: #ffd32a;
+    margin-bottom: 15px;
+}
+
+p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #dcdde1;
+}
+
+/* Skills Section */
+.skill {
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    width: 80%;
+    background: #dcdde1;
+    border-radius: 10px;
+    margin: 5px auto;
+    overflow: hidden;
+}
+
+.progress {
+    height: 20px;
+    color: #fff;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.html { width: 75%; background: #e74c3c; }
+.css { width: 75%; background: #3498db; }
+.bootstrap { width: 70%; background: #8e44ad; }
+.sql { width: 65%; background: #f39c12; }
+.python { width: 60%; background: #27ae60; }
+.java { width: 55%; background: #c0392b; }
+.pandas { width: 50%; background: #16a085; }
+
+/* Projects Section */
+.project-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project {
+    background: #2f3542;
+    color: #ffd32a;
+    border: 2px solid #ff9f43;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+}
+
+/* Contact Section */
+.social-icons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.icon-link {
+    font-size: 2rem;
+    color: #ff9f43;
+    transition: 0.3s;
+}
+
+.icon-link:hover {
+    color: #ff4757;
+}
